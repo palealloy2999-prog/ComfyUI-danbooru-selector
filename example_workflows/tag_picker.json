@@ -1,0 +1,40 @@
+{
+  "last_node_id": 1,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "PalealloyDanbooruSelector",
+      "pos": [
+        180,
+        140
+      ],
+      "size": [
+        480,
+        670
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PalealloyDanbooruSelector"
+      },
+      "widgets_values": [
+        "{\"version\":1,\"selected\":[{\"tag\":\"blue_eyes\",\"label\":\"???\",\"literal\":false},{\"tag\":\"long_hair\",\"label\":\"?????\",\"literal\":false}],\"separator\":\"comma\",\"remove_underscores\":true}"
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}

@@ -5,13 +5,13 @@ import { categoryGroups } from "./categories.js";
 
 const stylesheet = document.createElement("link");
 stylesheet.rel = "stylesheet";
-stylesheet.href = new URL("selecter.css", import.meta.url).href;
+stylesheet.href = new URL("selector.css", import.meta.url).href;
 document.head.append(stylesheet);
 
 let catalogPromise;
 function getCatalog() {
     if (!catalogPromise) {
-        catalogPromise = api.fetchApi("/danbooru-selecter/catalog").then(response => {
+        catalogPromise = api.fetchApi("/danbooru-selector/catalog").then(response => {
             if (!response.ok) throw new Error("HTTP " + response.status);
             return response.json();
         }).catch(error => {
@@ -29,7 +29,7 @@ function element(tag, className, text) {
     return el;
 }
 
-function createSelecter(node) {
+function createSelector(node) {
     const widget = node.widgets.find(item => item.name === "state");
     widget.type = "converted-widget";
     widget.computeSize = () => [0, -4];
@@ -294,7 +294,7 @@ function createSelecter(node) {
     });
     for (const type of ["pointerdown", "wheel", "keydown"]) listen(root, type, event => event.stopPropagation());
 
-    const display = node.addDOMWidget("danbooru_selecter", "danbooru_selecter", root, {
+    const display = node.addDOMWidget("danbooru_selector", "danbooru_selector", root, {
         serialize: false, hideOnZoom: false, getMinHeight: () => 480,
     });
     display.serialize = false;
@@ -343,8 +343,8 @@ function createSelecter(node) {
 }
 
 app.registerExtension({
-    name: "PALEALLOY.DanbooruSelecter",
+    name: "PALEALLOY.DanbooruSelector",
     nodeCreated(node) {
-        if (node.comfyClass === "PalealloyDanbooruSelecter") createSelecter(node);
+        if (node.comfyClass === "PalealloyDanbooruSelector") createSelector(node);
     },
 });

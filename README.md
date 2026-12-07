@@ -1,4 +1,4 @@
-# Danbooru Selecter
+# Danbooru Selector
 
 
 日本語のDanbooruタグ名とカスタム定型文からプロンプトを組み立てるComfyUIノードです。
@@ -9,11 +9,11 @@
 
 ```
 cd ComfyUI/custom_nodes
-git clone https://github.com/palealloy2999-prog/ComfyUI-danbooru-selecter
+git clone https://github.com/palealloy2999-prog/ComfyUI-danbooru-selector
 ```
 ## 使い方
 
-1. **PALEALLOY / Prompt → Danbooru Selecter** を追加します。
+1. **PALEALLOY / Prompt → Danbooru Selector** を追加します。
 2. 日本語・英語の全文検索は、プルダウンの選択に関わらず全カテゴリを検索します。カテゴリ・セクションを選ぶと、入力済みの検索語に関わらずその範囲のタグを表示します。最後に操作した側の結果が表示され、検索語とプルダウンの選択はそれぞれ保持されます。
 3. タグをクリックすると選択した順に追加され、色が変わります。選択中のタグをクリックすると解除できます。右端の ↗ はDanbooruの該当ページを新しいタブで開きます。リンクのない項目ではアイコンを表示しません。
 4. **STRING** 出力をCLIP Text Encodeなどのテキスト入力へ接続します。

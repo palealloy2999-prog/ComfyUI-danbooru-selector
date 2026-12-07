@@ -1,0 +1,9 @@
+﻿[
+  {"name":"empty","state":{"version":1,"selected":[],"separator":"pipe","remove_underscores":true},"expected":""},
+  {"name":"order and duplicate","state":{"version":1,"selected":[{"tag":"blue_eyes"},{"tag":"long_hair"},{"tag":"blue_eyes"}],"separator":"comma","remove_underscores":true},"expected":"blue eyes, long hair"},
+  {"name":"literal weighting","state":{"version":1,"selected":[{"tag":"character_%28series%29"},{"tag":"((best_quality)),(light:1.2)","literal":true}],"separator":"comma","remove_underscores":true},"expected":"character \\(series\\), ((best quality)),(light:1.2)"},
+  {"name":"pipe","state":{"version":1,"selected":[{"tag":"a_b"},{"tag":"c_d"}],"separator":"pipe","remove_underscores":false},"expected":"{a_b|c_d}"},
+  {"name":"semicolon","state":{"version":1,"selected":[{"tag":"a"},{"tag":"b"}],"separator":"semicolon","remove_underscores":true},"expected":"a;b"},
+  {"name":"literal percent","state":{"version":1,"selected":[{"tag":"100% quality","literal":true}],"separator":"comma","remove_underscores":true},"expected":"100% quality"},
+  {"name":"escaped brackets","state":{"version":1,"selected":[{"tag":"name_\\(series\\)"}],"separator":"comma","remove_underscores":true},"expected":"name \\(series\\)"}
+]

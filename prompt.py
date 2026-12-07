@@ -9,7 +9,7 @@ SEPARATORS = {"comma": ", ", "pipe": "|", "semicolon": ";"}
 def build_prompt(state):
     data = json.loads(state)
     if not isinstance(data, dict) or data.get("version") != 1:
-        raise ValueError("Unsupported Danbooru Selecter state version")
+        raise ValueError("Unsupported Danbooru Selector state version")
     selected = data.get("selected", [])
     if not isinstance(selected, list):
         raise ValueError("selected must be a list")

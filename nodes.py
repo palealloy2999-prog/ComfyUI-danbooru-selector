@@ -3,12 +3,12 @@ from comfy_api.latest import io
 from .prompt import DEFAULT_STATE, build_prompt
 
 
-class DanbooruSelecter(io.ComfyNode):
+class DanbooruSelector(io.ComfyNode):
     @classmethod
     def define_schema(cls):
         return io.Schema(
-            node_id="PalealloyDanbooruSelecter",
-            display_name="Danbooru Selecter",
+            node_id="PalealloyDanbooruSelector",
+            display_name="Danbooru Selector",
             category="PALEALLOY / Prompt",
             inputs=[io.String.Input(
                 "state", default=DEFAULT_STATE, socketless=True, dynamic_prompts=False,
